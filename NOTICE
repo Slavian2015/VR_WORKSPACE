@@ -1,0 +1,10 @@
+VR Workspace
+Copyright 2026 Slavian2015
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It uses, and does not include, software of others that the setup scripts download:
+- three.js (MIT), https://threejs.org
+- MediaMTX (MIT), https://github.com/bluenviron/mediamtx
+- faster-whisper (MIT), https://github.com/SYSTRAN/faster-whisper
+- Piper (GPL-3.0-or-later) and its voices, https://github.com/OHF-Voice/piper1-gpl

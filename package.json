@@ -1,6 +1,7 @@
 {
   "name": "vr-workspace",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
     "start": "node server.js",

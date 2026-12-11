@@ -115,7 +115,7 @@ setInterval(() => {
 // the user wants there; windows.py records those and works them. A wanted window that is open takes a slot and is
 // one more panel in the list of monitors, cut out of its stream (`crop`: left, top, width, height in the picture).
 // Ten at most, dialogs counted: each is a stream of its own (12 Mbit/s, a hardware encoder; what ten cost was
-// measured on the stand, see the README). And monitors and windows together at most PANELS: the page's shader takes
+// measured on the stand, see docs/MANUAL.md). And monitors and windows together at most PANELS: the page's shader takes
 // one texture for each and five for itself, and a phone's browser (and Chromium) gives a shader sixteen.
 const WINDOW_SLOTS = Array.from({ length: 10 }, (_, i) => `w${i}`), PANELS = 11
 let openWindows = []            // [{ id, title, w, h, left, top, parent }], as the extension last told; parent: the window a dialog belongs to, or 0

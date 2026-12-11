@@ -177,7 +177,7 @@ export default class VrWorkspacePrefs extends ExtensionPreferences {
         _('2. Android: Settings → Security → Encryption and credentials → Install a certificate → CA certificate → the downloaded file (the names differ by maker: search the settings for “certificate”)'),
         _('3. Open the link from the code at the top: iPhone in Safari, Android in Chrome. Then Share → Add to Home Screen (Chrome: ⋮ → Add to Home screen) and start it from there: on an iPhone only then it is fullscreen'),
         _('4. Switch off the rotation lock, hold the phone in landscape, tap the screen once and put it in the headset'),
-        _('A Samsung phone in a Gear VR starts the Oculus app when put in: switch that off once (see the README, “Android phone”)'),
+        _('A Samsung phone in a Gear VR starts the Oculus app when put in: switch that off once (see docs/MANUAL.md, “Android phone”)'),
       ]) first.add_row(typeof step === 'string' ? new Adw.ActionRow({ title: step }) : step)
       // Two ways to connect, a tab and a code each: on the Wi-Fi at home, and from anywhere over the internet. (At home
       // the second does not work: the router does not take the PC's own address on the internet from inside.) The tabs
