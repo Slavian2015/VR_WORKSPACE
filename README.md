@@ -2,7 +2,7 @@
 
 Your Linux desktop inside a 360° scene, seen through a phone in a VR headset.
 
-![A monitor and two application windows hang around the viewer, over a 360° photo](docs/sphere.jpg)
+![A monitor and six application windows hang around the viewer in three rows, over a 360° picture of a castle](docs/sphere.jpg)
 
 The phone is only a display and a motion sensor. Your monitors, extra virtual monitors and single application
 windows hang around you as curved panels; keyboard and mouse stay on the PC. Everything runs on your own PC and
@@ -22,6 +22,11 @@ Built with an iPhone 15 Pro in a Gear VR shell and GNOME 46 on Wayland (Ubuntu 2
 - **AI helper** (Claude): ask by voice to change settings, open and arrange windows, or look at what you mark with
   the mouse. It answers by voice.
 - **Languages** of the headset's interface: English, Russian, French.
+
+The list of applications in the headset, with your own field of favourites in the middle and the buttons for
+recording, head movement, settings and switching off above it:
+
+![The list of applications: icons around the viewer, four round buttons above them](docs/apps.jpg)
 
 ## Requirements
 
